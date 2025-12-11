@@ -1,0 +1,22 @@
+#include <iostream>
+#include <conio.h>
+using namespace std;
+int main() {
+	setlocale(0, "");
+		int num = 0;
+		int hrt = 1;
+	while (true) {
+		cout << "Сумматор чисел\nЧисло '0' означает конец сумматора\nВведите " << hrt << " Число: ";
+		int num_1;
+		cin >> num_1;
+		if (num_1 == 0) {
+			break;
+		}
+		else {
+			num = num + num_1;
+			hrt++;
+		}
+	}
+		cout << "Ваш ответ: " << num <<"\nНажмите любую кнопку для завершения\n";
+		char a = _getch();
+}
